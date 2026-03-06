@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+aiofiles
+python-multipart
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langchain-groq
+langchain-text-splitters
+pypdf
